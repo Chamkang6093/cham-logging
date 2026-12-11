@@ -6,7 +6,7 @@ import os
 
 
 class MicrosecondFormatter(logging.Formatter):
-    def formatTime(  # noqa: N802
+    def formatTime(
         self,
         record: logging.LogRecord,
         datefmt: str | None = None,
