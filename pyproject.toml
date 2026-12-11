@@ -1,6 +1,6 @@
 [build-system]
-requires = ['hatchling >= 1.26']
-build-backend = 'hatchling.build'
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["cham_logging"]
@@ -10,20 +10,31 @@ name = "cham-logging"
 version = "0.1.4"
 description = "A small stdlib-only helper for configuring Python logging."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [
-  { name = "Cham" },
-]
+authors = [{ name = "Cham" }]
 keywords = ["logging", "stdlib"]
 classifiers = [
-  "Development Status :: 3 - Alpha",
-  "Intended Audience :: Developers",
-  "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.12",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
 ]
 dependencies = []
 
 [project.urls]
 Repository = "https://github.com/Chamkang6093/cham-logging"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ASYNC", "PTH", "RUF"]
+
+[tool.ruff.format]
+docstring-code-format = true
+quote-style = "double"
+line-ending = "lf"
